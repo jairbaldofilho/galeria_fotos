@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Galeria de Fotos </title>
+    <style type="text/css">
+
+        body {
+            background-image: url("fotos/fundo.jpg");
+            background-attachment: fixed;
+            background-size: 100%;
+        }
+
+        .fotos {
+            width: 200px;
+            height: 200px;
+            margin: 10px;
+            float: left;
+            border-width: 2px;
+            border-style: solid;
+            border-color: black;
+            filter: grayscale(100%);
+        }
+
+        .fotos:hover {
+            border-color: gold;
+            -webkit-filter: none;
+        }
+
+        #principal {
+            width: 672px;
+            height: 448px;
+            margin: auto;
+        }
+
+    </style>
+
+    <script src="lightbox/js/jquery-1.11.0.min.js"></script>
+    <script src="lightbox/js/lightbox.min.js"></script>
+    <link href="lightbox/css/lightbox.css" rel="stylesheet" />
+
+
+</head>
+<body>
+
+    <div id="principal"> 
+        <div class="fotos"> <a href="fotos/foto_01.jpeg" data-lightbox="carro1">  <img src="fotos/mini/foto_01.jpg"> </a> </div>
+        <div class="fotos"> <a href="fotos/foto_01.jpeg" data-lightbox="carro1">  <img src="fotos/mini/foto_01.jpg"> </a> </div>
+        <div class="fotos"> <a href="fotos/foto_01.jpeg" data-lightbox="carro1">  <img src="fotos/mini/foto_01.jpg"> </a> </div>
+
+        <div class="fotos"> <a href="fotos/foto_01.jpeg" data-lightbox="carro1">  <img src="fotos/mini/foto_01.jpg"> </a> </div>
+        <div class="fotos"> <a href="fotos/foto_01.jpeg" data-lightbox="carro1">  <img src="fotos/mini/foto_01.jpg"> </a> </div>
+        <div class="fotos"> <a href="fotos/foto_01.jpeg" data-lightbox="carro1">  <img src="fotos/mini/foto_01.jpg"> </a> </div>
+    </div> 
+    
+</body>
+</html>
